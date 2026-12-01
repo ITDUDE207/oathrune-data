@@ -1,1 +1,10 @@
-{}
+{
+  "hi": {
+    "password_hash": "scrypt:32768:8:1$yO611UOGy6TGa8To$73ff8c97126a09e81b4da33723ee502a8b586dddfc071fdf3caee78ef5530fae7e9826bab4911cd8351eaa480409296711a75f49c7eb790136ce142bcfd251fb",
+    "bio": "No bio set yet.",
+    "notes": [],
+    "inbox": [],
+    "created_at": "2026-12-01T03:54:39+00:00",
+    "last_login": "2026-12-01T03:54:39+00:00"
+  }
+}
